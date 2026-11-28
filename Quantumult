@@ -65,9 +65,9 @@ alias = /iosapps.itunes.apple.com/iosapps.itunes.apple.com.download.ks-cdn.com
 doh-server=https://dns.alidns.com/dns-query,https://doh.pub/dns-query,https://1.1.1.1/dns-query
 
 [policy]
-static=emby, emby-自动测速, proxy, direct, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Emby.png
-url-latency-benchmark=emby-自动测速, server-tag-regex=^(?:(?=.*新加坡)(?=.*(?<!\d)0\.1(?!\d))|.*WS新加坡).*$, check-interval=300, tolerance=50, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Emby.png
-static=全球加速, proxy, emby, direct, 美国节点, 台湾节点, 香港节点, 日本节点, 狮城节点, 菲律宾节点, 印度节点, 韩国节点, 德国节点, 英国节点, 土耳其节点, 尼日利亚节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
+static=媒体节点, 媒体自动测速, proxy, direct, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Emby.png
+url-latency-benchmark=媒体自动测速, server-tag-regex=^(?:(?=.*新加坡)(?=.*(?<!\d)0\.1(?!\d))|.*WS新加坡).*$, check-interval=300, tolerance=50, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Emby.png
+static=全球加速, proxy, 媒体节点, direct, 美国节点, 台湾节点, 香港节点, 日本节点, 狮城节点, 菲律宾节点, 印度节点, 韩国节点, 德国节点, 英国节点, 土耳其节点, 尼日利亚节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
 static=香港节点, server-tag-regex=(?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|美)).)*$, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png
 static=台湾节点, server-tag-regex=(?=.*(台|TW|(?i)Taiwan|Tai Wan))^((?!(港|日|韩|新|美)).)*$, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
 static=日本节点, server-tag-regex=(?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美)).)*$, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
@@ -88,8 +88,8 @@ https://raw.githubusercontent.com/ddgksf2013/Filter/master/Unbreak.list, tag=规
 https://raw.githubusercontent.com/Cats-Team/AdRules/main/qx.conf, tag=广告终结者, force-policy=reject, update-interval=172800, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/ppmina/Quantumult_X-rules/release/ruleset/apple.txt, tag=苹果服务, force-policy=direct, update-interval=172800, opt-parser=false, enabled=true
 [filter_local]
-#host-keyword, surrit, emby
-#host-keyword, missav, emby
+#host-keyword, surrit, 媒体节点
+#host-keyword, missav, 媒体节点
 host-suffix, sooplive.co.kr, direct
 host-suffix, sooplive.com, direct
 host-suffix, cloudflare.com, proxy
@@ -102,7 +102,7 @@ host-suffix, amazon.cn, direct
 host-suffix, amazon.co.jp, direct
 host-suffix, amazon.co.uk, direct
 host-suffix, amazonaws.com, direct
-host-keyword, ouonet, emby
+host-keyword, ouonet, 媒体节点
 ip-cidr, 10.0.0.0/8, direct
 ip-cidr, 127.0.0.0/8, direct
 ip-cidr, 172.16.0.0/12, direct
