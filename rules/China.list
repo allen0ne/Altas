@@ -1,0 +1,79 @@
+# 国内常用应用与网站，匹配主域名和常用资源域名。
+# 参考 https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX
+# 服务域名可能变化，应结合客户端连接日志维护。共享云服务域名不整体纳入。
+
+# 微信、微信支付和腾讯常用服务
+host-suffix, weixin.qq.com, direct
+host-suffix, wx.qq.com, direct
+host-suffix, weixin.com, direct
+host-suffix, wechat.com, direct
+host-suffix, servicewechat.com, direct
+host-suffix, weixinbridge.com, direct
+host-suffix, wechatpay.com, direct
+host-suffix, tenpay.com, direct
+host-suffix, qpic.cn, direct
+host-suffix, qlogo.cn, direct
+host-suffix, wx.gtimg.com, direct
+
+# 支付宝、淘宝、天猫和闲鱼
+host-suffix, alipay.com, direct
+host-suffix, alipayobjects.com, direct
+host-suffix, taobao.com, direct
+host-suffix, tmall.com, direct
+host-suffix, tmall.hk, direct
+host-suffix, taobaocdn.com, direct
+host-suffix, alicdn.com, direct
+host-suffix, goofish.com, direct
+host-suffix, 1688.com, direct
+
+# 京东
+host-suffix, jd.com, direct
+host-suffix, jd.hk, direct
+host-suffix, 360buy.com, direct
+host-suffix, 360buyimg.com, direct
+host-suffix, jdpay.com, direct
+
+# 抖音
+host-suffix, douyin.com, direct
+host-suffix, douyinpic.com, direct
+host-suffix, douyinvod.com, direct
+host-suffix, iesdouyin.com, direct
+host-suffix, amemv.com, direct
+host-suffix, snssdk.com, direct
+
+# 哔哩哔哩
+host-suffix, bilibili.com, direct
+host-suffix, bilibili.cn, direct
+host-suffix, biliapi.com, direct
+host-suffix, biliapi.net, direct
+host-suffix, bilivideo.com, direct
+host-suffix, bilivideo.cn, direct
+host-suffix, bilivideo.net, direct
+host-suffix, hdslb.com, direct
+host-suffix, b23.tv, direct
+host-suffix, acgvideo.com, direct
+
+# 高德地图、百度
+host-suffix, amap.com, direct
+host-suffix, autogps.com, direct
+host-suffix, baidu.com, direct
+host-suffix, baidu.cn, direct
+host-suffix, bdstatic.com, direct
+host-suffix, bdimg.com, direct
+host-suffix, baidupcs.com, direct
+
+# 美团、大众点评、小红书、微博、知乎、拼多多
+host-suffix, meituan.com, direct
+host-suffix, meituan.net, direct
+host-suffix, dianping.com, direct
+host-suffix, sankuai.com, direct
+host-suffix, xiaohongshu.com, direct
+host-suffix, xhscdn.com, direct
+host-suffix, xhscdn.net, direct
+host-suffix, weibo.com, direct
+host-suffix, weibo.cn, direct
+host-suffix, sinaimg.cn, direct
+host-suffix, zhihu.com, direct
+host-suffix, zhimg.com, direct
+host-suffix, yangkeduo.com, direct
+host-suffix, pinduoduo.com, direct

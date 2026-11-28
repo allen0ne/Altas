@@ -9,6 +9,8 @@ host-suffix, anthropic.com, Claude
 host-suffix, claude.ai, Claude
 host, ai.google.dev, Gemini
 host, makersuite.google.com, Gemini
+host, alkalimakersuite-pa.clients6.google.com, Gemini
+host-suffix, proactivebackend-pa.googleapis.com, Gemini
 host, generativelanguage.googleapis.com, Gemini
 host-suffix, gemini.google.com, Gemini
 host-suffix, bard.google.com, Gemini
