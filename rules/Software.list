@@ -2,6 +2,8 @@
 # 参考 https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX
 
 # YouTubeMusic
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
 host, music.youtube.com, proxy
 user-agent, *YouTubeMusic*, proxy
 user-agent, *com.google.ios.youtubemusic*, proxy
@@ -9,6 +11,8 @@ user-agent, YouTubeMusic*, proxy
 user-agent, com.google.ios.youtubemusic*, proxy
 
 # YouTube
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
 host, youtubei.googleapis.com, proxy
 host, yt3.ggpht.com, proxy
 host-suffix, googlevideo.com, proxy
@@ -31,6 +35,8 @@ user-agent, *youtube*, proxy
 user-agent, com.google.ios.youtube*, proxy
 
 # X
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
 host-suffix, ads-twitter.com, proxy
 host-suffix, cms-twdigitalassets.com, proxy
 host-suffix, periscope.tv, proxy
@@ -65,6 +71,8 @@ ip-cidr, 209.237.192.0/19, proxy
 ip-cidr, 69.195.160.0/19, proxy
 
 # Telegram
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
 host, api.imem.app, proxy
 host, api.swiftgram.app, proxy
 host-suffix, cdn-telegram.org, proxy
@@ -107,6 +115,8 @@ ip-asn, 62014, proxy
 ip-asn, 62041, proxy
 
 # Spotify
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
 host, audio4-ak-spotify-com.akamaized.net, proxy
 host, cdn-spotify-experiments.conductrics.com, proxy
 host, heads-ak-spotify-com.akamaized.net, proxy
@@ -139,6 +149,8 @@ ip-cidr, 104.154.127.126/32, proxy
 ip-cidr, 35.186.224.47/32, proxy
 
 # Meta
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
 host-suffix, cdninstagram.com, proxy
 host-suffix, instagr.am, proxy
 host-suffix, instagram.com, proxy
@@ -163,6 +175,8 @@ ip-asn, 32934, proxy
 host-suffix, threads.com, proxy
 
 # GitHub
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
 host-suffix, atom.io, proxy
 host-suffix, dependabot.com, proxy
 host-suffix, ghcr.io, proxy
@@ -196,6 +210,27 @@ host-suffix, thegithubshop.com, proxy
 host-keyword, github, proxy
 
 # Google
+# BEGIN AUTO UPSTREAM
+host, clientservices.googleapis.com, proxy
+host, fonts.googleapis.com, proxy
+host, fonts.gstatic.com, proxy
+host, mtalk.google.com, proxy
+host, redirector.c.bigcache.googleapis.com, proxy
+host, redirector.gvt1.com, proxy
+host, safebrowsing-cache.google.com, proxy
+host, safebrowsing.googleapis.com, proxy
+host, translate.googleapis.com, proxy
+host, www.googleapis.com, proxy
+host, lens.l.google.com, proxy
+host-suffix, beacons.gvt2.com, proxy
+host-suffix, beacons2.gvt2.com, proxy
+host-suffix, beacons3.gvt2.com, proxy
+host-suffix, gcp.gvt2.com, proxy
+host-suffix, redirector.gcpcdn.gvt1.com, proxy
+host-suffix, redirector.gvt1.com, proxy
+host-suffix, redirector.offline-maps.gvt1.com, proxy
+host-suffix, redirector.snap.gvt1.com, proxy
+# END AUTO UPSTREAM
 host-suffix, android.com, proxy
 host-suffix, androidify.com, proxy
 host-suffix, appspot.com, proxy

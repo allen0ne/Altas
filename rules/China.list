@@ -3,6 +3,17 @@
 # 服务域名可能变化，应结合客户端连接日志维护。共享云服务域名不整体纳入。
 
 # 微信、微信支付和腾讯常用服务
+# BEGIN AUTO UPSTREAM
+host, dl.wechat.com, direct
+host, sgfindershort.wechat.com, direct
+host, sgilinkshort.wechat.com, direct
+host, sglong.wechat.com, direct
+host, sgminorshort.wechat.com, direct
+host, sgquic.wechat.com, direct
+host, sgshort.wechat.com, direct
+host, tencentmap.wechat.com, direct
+host, wx.tenpay.com, direct
+# END AUTO UPSTREAM
 host-suffix, weixin.qq.com, direct
 host-suffix, wx.qq.com, direct
 host-suffix, weixin.com, direct
@@ -16,6 +27,8 @@ host-suffix, qlogo.cn, direct
 host-suffix, wx.gtimg.com, direct
 
 # 支付宝、淘宝、天猫和闲鱼
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
 host-suffix, alipay.com, direct
 host-suffix, alipayobjects.com, direct
 host-suffix, taobao.com, direct
@@ -27,6 +40,8 @@ host-suffix, goofish.com, direct
 host-suffix, 1688.com, direct
 
 # 京东
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
 host-suffix, jd.com, direct
 host-suffix, jd.hk, direct
 host-suffix, 360buy.com, direct
@@ -34,6 +49,8 @@ host-suffix, 360buyimg.com, direct
 host-suffix, jdpay.com, direct
 
 # 抖音
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
 host-suffix, douyin.com, direct
 host-suffix, douyinpic.com, direct
 host-suffix, douyinvod.com, direct
@@ -42,6 +59,8 @@ host-suffix, amemv.com, direct
 host-suffix, snssdk.com, direct
 
 # 哔哩哔哩
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
 host-suffix, bilibili.com, direct
 host-suffix, bilibili.cn, direct
 host-suffix, biliapi.com, direct
@@ -54,6 +73,8 @@ host-suffix, b23.tv, direct
 host-suffix, acgvideo.com, direct
 
 # 高德地图、百度
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
 host-suffix, amap.com, direct
 host-suffix, autogps.com, direct
 host-suffix, baidu.com, direct
@@ -63,6 +84,8 @@ host-suffix, bdimg.com, direct
 host-suffix, baidupcs.com, direct
 
 # 美团、大众点评、小红书、微博、知乎、拼多多
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
 host-suffix, meituan.com, direct
 host-suffix, meituan.net, direct
 host-suffix, dianping.com, direct

@@ -1,0 +1,35 @@
+name: Update routing rules
+
+on:
+  schedule:
+    - cron: '23 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-routing-rules
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - name: Update rules from upstream
+        run: python3 scripts/update_rules.py
+      - name: Commit changed rules
+        run: |
+          git add rules/AI.list rules/Software.list rules/China.list
+          if git diff --cached --quiet; then
+            echo 'No rule updates.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update routing rules from upstream'
+          git push origin HEAD:master
