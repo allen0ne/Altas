@@ -24,9 +24,6 @@ host-suffix, youtubei.googleapis.com, 全球加速
 host-suffix, youtubekids.com, 全球加速
 host-suffix, yt.be, 全球加速
 host-suffix, ytimg.com, 全球加速
-host-wildcard, youtube.*, 全球加速
-host-wildcard, youtube.*.*, 全球加速
-host-wildcard, youtube.com.*, 全球加速
 
 # X
 # BEGIN AUTO UPSTREAM
