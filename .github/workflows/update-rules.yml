@@ -2,7 +2,7 @@ name: Update routing rules
 
 on:
   schedule:
-    - cron: '23 2 * * 1'
+    - cron: '0 16 * * *'
   workflow_dispatch:
 
 permissions:
