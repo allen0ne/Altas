@@ -1,0 +1,7 @@
+# ChatGPT 分流规则。策略由主配置的分流资源指定。
+# 参考 https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX
+host-suffix, chatgpt.com, proxy
+host-suffix, openai.com, proxy
+host-suffix, oaistatic.com, proxy
+host-suffix, oaiusercontent.com, proxy
+host-suffix, openaiapi-site.azureedge.net, proxy

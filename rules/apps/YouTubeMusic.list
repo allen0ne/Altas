@@ -1,0 +1,7 @@
+# YouTube Music 分流规则。策略由主配置的分流资源指定。
+# 参考 https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX
+host, music.youtube.com, proxy
+user-agent, *YouTubeMusic*, proxy
+user-agent, *com.google.ios.youtubemusic*, proxy
+user-agent, YouTubeMusic*, proxy
+user-agent, com.google.ios.youtubemusic*, proxy

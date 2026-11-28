@@ -1,0 +1,12 @@
+# Gemini 分流规则。策略由主配置的分流资源指定。
+# 参考 https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX
+host, ai.google.dev, proxy
+host, makersuite.google.com, proxy
+host, alkalimakersuite-pa.clients6.google.com, proxy
+host-suffix, proactivebackend-pa.googleapis.com, proxy
+host, generativelanguage.googleapis.com, proxy
+host-suffix, gemini.google.com, proxy
+host-suffix, bard.google.com, proxy
+host-suffix, deepmind.com, proxy
+host-suffix, deepmind.google, proxy
+host-suffix, generativeai.google, proxy

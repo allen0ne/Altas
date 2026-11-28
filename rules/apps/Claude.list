@@ -1,0 +1,4 @@
+# Claude 分流规则。策略由主配置的分流资源指定。
+# 参考 https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX
+host-suffix, anthropic.com, proxy
+host-suffix, claude.ai, proxy
