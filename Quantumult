@@ -81,19 +81,9 @@ static=英国节点, server-tag-regex=(?i)(英国|英國|United Kingdom|AnyTLS\.
 static=土耳其节点, server-tag-regex=(?i)(土耳其|Turkey|Türkiye|AnyTLS\.TR), img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Turkey.png
 static=尼日利亚节点, server-tag-regex=(?i)(尼日利亚|尼日利亞|Nigeria|AnyTLS\.NG), img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Africa_Map.png
 [filter_remote]
-https://raw.githubusercontent.com/allen0ne/Altas/master/rules/apps/ChatGPT.list, tag=ChatGPT, force-policy=美国节点, update-interval=172800, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/allen0ne/Altas/master/rules/apps/Gemini.list, tag=Gemini, force-policy=美国节点, update-interval=172800, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/allen0ne/Altas/master/rules/apps/Claude.list, tag=Claude, force-policy=美国节点, update-interval=172800, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/allen0ne/Altas/master/rules/apps/Grok.list, tag=Grok, force-policy=美国节点, update-interval=172800, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/allen0ne/Altas/master/rules/apps/YouTubeMusic.list, tag=YouTube Music, force-policy=全球加速, update-interval=172800, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/allen0ne/Altas/master/rules/apps/YouTube.list, tag=YouTube, force-policy=全球加速, update-interval=172800, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/allen0ne/Altas/master/rules/apps/X.list, tag=X, force-policy=全球加速, update-interval=172800, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/allen0ne/Altas/master/rules/apps/Telegram.list, tag=Telegram, force-policy=全球加速, update-interval=172800, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/allen0ne/Altas/master/rules/apps/Spotify.list, tag=Spotify, force-policy=全球加速, update-interval=172800, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/allen0ne/Altas/master/rules/apps/Meta.list, tag=Meta, force-policy=全球加速, update-interval=172800, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/allen0ne/Altas/master/rules/apps/GitHub.list, tag=GitHub, force-policy=全球加速, update-interval=172800, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/allen0ne/Altas/master/rules/apps/Google.list, tag=Google, force-policy=全球加速, update-interval=172800, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/allen0ne/Altas/master/rules/China.list, tag=国内常用软件, update-interval=172800, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/allen0ne/Altas/master/rules/AI.list, tag=AI服务, force-policy=美国节点, update-interval=172800, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/allen0ne/Altas/master/rules/Software.list, tag=国外常用软件, force-policy=全球加速, update-interval=172800, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/allen0ne/Altas/master/rules/China.list, tag=国内常用软件, force-policy=direct, update-interval=172800, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/ddgksf2013/Filter/master/Unbreak.list, tag=规则修正, force-policy=direct, update-interval=172800, opt-parser=true, enabled=true
 https://raw.githubusercontent.com/Cats-Team/AdRules/main/qx.conf, tag=广告终结者, force-policy=reject, update-interval=172800, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Apple/Apple.list, tag=苹果服务, force-policy=direct, update-interval=172800, opt-parser=true, enabled=true

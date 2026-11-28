@@ -1,5 +1,14 @@
-# Gemini 分流规则。策略由主配置的分流资源指定。
+# AI 服务分流规则，同类服务共用一个策略。
 # 参考 https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX
+
+# ChatGPT
+host-suffix, chatgpt.com, proxy
+host-suffix, openai.com, proxy
+host-suffix, oaistatic.com, proxy
+host-suffix, oaiusercontent.com, proxy
+host-suffix, openaiapi-site.azureedge.net, proxy
+
+# Gemini
 host, ai.google.dev, proxy
 host, makersuite.google.com, proxy
 host, alkalimakersuite-pa.clients6.google.com, proxy
@@ -10,3 +19,12 @@ host-suffix, bard.google.com, proxy
 host-suffix, deepmind.com, proxy
 host-suffix, deepmind.google, proxy
 host-suffix, generativeai.google, proxy
+
+# Claude
+host-suffix, anthropic.com, proxy
+host-suffix, claude.ai, proxy
+
+# Grok
+host, grok.com, proxy
+host-suffix, grok.com, proxy
+host-suffix, x.ai, proxy
