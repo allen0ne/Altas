@@ -211,25 +211,6 @@ host-keyword, github, proxy
 
 # Google
 # BEGIN AUTO UPSTREAM
-host, clientservices.googleapis.com, proxy
-host, fonts.googleapis.com, proxy
-host, fonts.gstatic.com, proxy
-host, mtalk.google.com, proxy
-host, redirector.c.bigcache.googleapis.com, proxy
-host, redirector.gvt1.com, proxy
-host, safebrowsing-cache.google.com, proxy
-host, safebrowsing.googleapis.com, proxy
-host, translate.googleapis.com, proxy
-host, www.googleapis.com, proxy
-host, lens.l.google.com, proxy
-host-suffix, beacons.gvt2.com, proxy
-host-suffix, beacons2.gvt2.com, proxy
-host-suffix, beacons3.gvt2.com, proxy
-host-suffix, gcp.gvt2.com, proxy
-host-suffix, redirector.gcpcdn.gvt1.com, proxy
-host-suffix, redirector.gvt1.com, proxy
-host-suffix, redirector.offline-maps.gvt1.com, proxy
-host-suffix, redirector.snap.gvt1.com, proxy
 # END AUTO UPSTREAM
 host-suffix, android.com, proxy
 host-suffix, androidify.com, proxy

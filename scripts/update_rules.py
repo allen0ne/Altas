@@ -10,23 +10,31 @@ import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_URL = "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/{0}/{0}.list"
+GEO_URL = "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/{}.list"
+ACL_URL = "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/{}.list"
 BEGIN = "# BEGIN AUTO UPSTREAM"
 END = "# END AUTO UPSTREAM"
 
 # Sources are limited to the services in the manually curated sections.
 SECTIONS = {
     "AI.list": {
-        "ChatGPT": ("OpenAI",), "Gemini": ("Gemini",), "Claude": ("Claude",),
+        "ChatGPT": ("OpenAI", "geo:openai", "acl:OpenAi"),
+        "Gemini": ("Gemini", "geo:google-gemini"),
+        "Claude": ("Claude", "geo:anthropic"), "Grok": ("geo:xai",),
     },
     "Software.list": {
-        "YouTubeMusic": ("YouTubeMusic",), "YouTube": ("YouTube",),
-        "X": ("Twitter",), "Telegram": ("Telegram",), "Spotify": ("Spotify",),
-        "Meta": ("Facebook", "Instagram"), "GitHub": ("GitHub",), "Google": ("Google",),
+        "YouTubeMusic": ("YouTubeMusic", "acl:YouTubeMusic"),
+        "YouTube": ("YouTube", "geo:youtube", "acl:YouTube"),
+        "X": ("Twitter", "geo:twitter"), "Telegram": ("Telegram", "geo:telegram"),
+        "Spotify": ("Spotify", "geo:spotify", "acl:Spotify"),
+        "Meta": ("Facebook", "Instagram", "geo:facebook"),
+        "GitHub": ("GitHub", "geo:github"), "Google": ("Google", "geo:google"),
     },
     "China.list": {
         "微信、微信支付和腾讯常用服务": ("WeChat",),
         "支付宝、淘宝、天猫和闲鱼": ("Alibaba",),
-        "京东": ("JingDong",), "抖音": ("DouYin",), "哔哩哔哩": ("BiliBili",),
+        "京东": ("JingDong",), "抖音": ("DouYin", "geo:douyin"),
+        "哔哩哔哩": ("BiliBili", "geo:bilibili"),
         "高德地图、百度": ("Baidu",),
         "美团、大众点评、小红书、微博、知乎、拼多多": ("MeiTuan", "XiaoHongShu", "Weibo", "Zhihu"),
     },
@@ -54,14 +62,32 @@ def parse_rule(line, source):
 
 
 def fetch(name):
-    request = urllib.request.Request(BASE_URL.format(name), headers={"User-Agent": "Altas-rule-updater/1.0"})
+    provider, sep, source = name.partition(":")
+    if not sep:
+        provider, source = "blackmatrix", name
+    urls = {"blackmatrix": BASE_URL, "geo": GEO_URL, "acl": ACL_URL}
+    request = urllib.request.Request(urls[provider].format(source), headers={"User-Agent": "Altas-rule-updater/1.0"})
     with urllib.request.urlopen(request, timeout=30) as response:
         data = response.read(2_000_001)
     if len(data) > 2_000_000:
         raise ValueError(f"Source {name} is unexpectedly large")
     text = data.decode("utf-8-sig")
-    rules = [parse_rule(line.strip(), name) for line in text.splitlines()
-             if line.strip() and not line.lstrip().startswith(("#", ";"))]
+    rules = []
+    for line in text.splitlines():
+        line = line.strip()
+        if not line or line.startswith(("#", ";")):
+            continue
+        if provider == "geo":
+            kind = "host-suffix" if line.startswith("+.") else "host"
+            value = line[2:] if line.startswith("+.") else line
+            line = f"{kind}, {value}, proxy"
+        elif provider == "acl":
+            parts = [part.strip() for part in line.split(",")]
+            kinds = {"DOMAIN": "host", "DOMAIN-SUFFIX": "host-suffix", "DOMAIN-KEYWORD": "host-keyword"}
+            if len(parts) != 2 or parts[0] not in kinds:
+                raise ValueError(f"Unsupported ACL4SSR rule in {name}: {line}")
+            line = f"{kinds[parts[0]]}, {parts[1]}, proxy"
+        rules.append(parse_rule(line, name))
     if not rules:
         raise ValueError(f"Source {name} contains no rules")
     return rules
@@ -116,6 +142,7 @@ def update_file(path, sections, upstream):
                          if item.strip() and not item.lstrip().startswith("#")]
         suffixes = [value for kind, value in section_rules if kind == "host-suffix"]
         exact_hosts = {value for kind, value in section_rules if kind == "host"}
+        keywords = {value for kind, value in section_rules if kind == "host-keyword"}
         if not suffixes and not exact_hosts:
             raise ValueError(f"No curated domains in {path}, section {section}")
         generated = []
@@ -125,8 +152,26 @@ def update_file(path, sections, upstream):
                     (kind == "host" and value in exact_hosts) or
                     any(value == suffix or value.endswith("." + suffix) for suffix in suffixes))
                 allowed_music = section == "YouTubeMusic" and kind in {"host", "host-suffix", "user-agent"}
+                allowed_grok = section == "Grok" and source == "geo:xai" and kind in {"host", "host-suffix"}
+                gemini_hosts = {
+                    "alkalicore-pa.clients6.google.com",
+                    "geminiweb-pa.clients.google.com",
+                    "geminiweb-pa.clients6.google.com",
+                    "appsgenaiserver-pa.clients.google.com",
+                    "appsgenaiserver-pa.clients6.google.com",
+                    "appsgenaiserver-pa.googleapis.com",
+                }
+                gemini_suffixes = {"gemini.google", "gemini.gstatic.com"}
+                allowed_gemini = section == "Gemini" and source == "geo:google-gemini" and (
+                    (kind == "host" and value in gemini_hosts) or
+                    (kind == "host-suffix" and value in gemini_suffixes)
+                )
+                allowed_keyword = kind == "host-keyword" and value in keywords
                 allowed_telegram = section == "Telegram" and kind in {"ip-cidr", "ip6-cidr", "ip-asn"}
-                if (allowed_domain or allowed_music or allowed_telegram) and (kind, value) not in seen:
+                covered = kind in {"host", "host-suffix"} and any(
+                    value == suffix or value.endswith("." + suffix) for suffix in suffixes
+                )
+                if (allowed_domain or allowed_music or allowed_grok or allowed_gemini or allowed_keyword or allowed_telegram) and not covered and (kind, value) not in seen:
                     generated.append(f"{kind}, {value}, {policy}")
                     seen.add((kind, value))
         output.extend([BEGIN, *generated, END])

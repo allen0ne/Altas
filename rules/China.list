@@ -4,15 +4,6 @@
 
 # 微信、微信支付和腾讯常用服务
 # BEGIN AUTO UPSTREAM
-host, dl.wechat.com, direct
-host, sgfindershort.wechat.com, direct
-host, sgilinkshort.wechat.com, direct
-host, sglong.wechat.com, direct
-host, sgminorshort.wechat.com, direct
-host, sgquic.wechat.com, direct
-host, sgshort.wechat.com, direct
-host, tencentmap.wechat.com, direct
-host, wx.tenpay.com, direct
 # END AUTO UPSTREAM
 host-suffix, weixin.qq.com, direct
 host-suffix, wx.qq.com, direct
