@@ -90,10 +90,18 @@ https://raw.githubusercontent.com/ppmina/Quantumult_X-rules/release/ruleset/appl
 [filter_local]
 #host-keyword, surrit, emby
 #host-keyword, missav, emby
-host-keyword, sooplive, direct
-host-keyword, cloudflare, proxy
-host-keyword, bitwarden, direct
-host-keyword, amazon, direct
+host-suffix, sooplive.co.kr, direct
+host-suffix, sooplive.com, direct
+host-suffix, cloudflare.com, proxy
+host-suffix, cloudflare.net, proxy
+host-suffix, cloudflareinsights.com, proxy
+host-suffix, bitwarden.com, direct
+host-suffix, bitwarden.eu, direct
+host-suffix, amazon.com, direct
+host-suffix, amazon.cn, direct
+host-suffix, amazon.co.jp, direct
+host-suffix, amazon.co.uk, direct
+host-suffix, amazonaws.com, direct
 host-keyword, ouonet, emby
 ip-cidr, 10.0.0.0/8, direct
 ip-cidr, 127.0.0.0/8, direct
