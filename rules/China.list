@@ -91,3 +91,55 @@ host-suffix, zhihu.com, direct
 host-suffix, zhimg.com, direct
 host-suffix, yangkeduo.com, direct
 host-suffix, pinduoduo.com, direct
+host-suffix, pinduoduo.net, direct
+host-suffix, pddcdn.com, direct
+host-suffix, pddpic.com, direct
+host-suffix, pddim.com, direct
+
+# 通讯办公：QQ、企业微信、钉钉、飞书
+host-suffix, qq.com, direct
+host-suffix, dingtalk.com, direct
+host-suffix, dingtalk.cn, direct
+host-suffix, dingtalk.net, direct
+host-suffix, dingtalkapps.com, direct
+host-suffix, feishu.cn, direct
+host-suffix, feishu.com, direct
+host-suffix, feishucdn.com, direct
+
+# 支付金融：银联
+host-suffix, chinaunionpay.com, direct
+host-suffix, chinaunionpay.net, direct
+host-suffix, 95516.com, direct
+host-suffix, chinapay.com, direct
+host-suffix, chinaums.com, direct
+
+# 出行：滴滴
+host-suffix, didi.cn, direct
+host-suffix, didichuxing.com, direct
+host-suffix, didistatic.com, direct
+host-suffix, xiaojukeji.com, direct
+host-suffix, udache.com, direct
+
+# 视频娱乐：快手、爱奇艺
+host-suffix, kuaishou.com, direct
+host-suffix, gifshow.com, direct
+host-suffix, kuaishouzt.com, direct
+host-suffix, iqiyi.com, direct
+host-suffix, qiyi.com, direct
+host-suffix, qiyipic.com, direct
+
+# 音乐：网易云音乐、QQ音乐、酷狗
+host-suffix, music.163.com, direct
+host-suffix, music.126.net, direct
+host-suffix, music.qq.com, direct
+host-suffix, y.qq.com, direct
+host-suffix, kugou.com, direct
+host-suffix, kuwo.cn, direct
+
+# 网盘：阿里云盘、天翼云盘、115
+host-suffix, aliyundrive.com, direct
+host-suffix, alipan.com, direct
+host-suffix, cloud.189.cn, direct
+host-suffix, 115.com, direct
+host-suffix, 115cdn.com, direct
+host-suffix, 115img.com, direct

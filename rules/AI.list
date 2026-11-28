@@ -1,49 +1,99 @@
-# AI 服务分流规则，同类服务共用一个策略。
+# AI 服务分流规则，AI 专属域名使用现有全球加速策略。
 # 参考 https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX
 
 # ChatGPT
 # BEGIN AUTO UPSTREAM
 # END AUTO UPSTREAM
-host-suffix, chatgpt.com, proxy
-host-suffix, openai.com, proxy
-host-suffix, oaistatic.com, proxy
-host-suffix, oaiusercontent.com, proxy
-host-suffix, openaiapi-site.azureedge.net, proxy
+host-suffix, chatgpt.com, 全球加速
+host-suffix, openai.com, 全球加速
+host-suffix, oaistatic.com, 全球加速
+host-suffix, oaiusercontent.com, 全球加速
+host-suffix, openaiapi-site.azureedge.net, 全球加速
+host-suffix, sora.com, 全球加速
+host-suffix, chatgpt.livekit.cloud, 全球加速
+host, openaiassets.blob.core.windows.net, 全球加速
+host, openaicomproductionae4b.blob.core.windows.net, 全球加速
+host, openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net, 全球加速
+host, production-openaicom-storage.azureedge.net, 全球加速
 
 # Gemini
 # BEGIN AUTO UPSTREAM
-host, alkalicore-pa.clients6.google.com, proxy
-host, geminiweb-pa.clients.google.com, proxy
-host, geminiweb-pa.clients6.google.com, proxy
-host, appsgenaiserver-pa.clients.google.com, proxy
-host, appsgenaiserver-pa.clients6.google.com, proxy
-host, appsgenaiserver-pa.googleapis.com, proxy
-host-suffix, gemini.google, proxy
-host-suffix, gemini.gstatic.com, proxy
+host, alkalicore-pa.clients6.google.com, 全球加速
+host, geminiweb-pa.clients.google.com, 全球加速
+host, geminiweb-pa.clients6.google.com, 全球加速
+host, appsgenaiserver-pa.clients.google.com, 全球加速
+host, appsgenaiserver-pa.clients6.google.com, 全球加速
+host, appsgenaiserver-pa.googleapis.com, 全球加速
+host-suffix, gemini.google, 全球加速
+host-suffix, gemini.gstatic.com, 全球加速
 # END AUTO UPSTREAM
-host, ai.google.dev, proxy
-host, makersuite.google.com, proxy
-host, alkalimakersuite-pa.clients6.google.com, proxy
-host-suffix, proactivebackend-pa.googleapis.com, proxy
-host, generativelanguage.googleapis.com, proxy
-host-suffix, gemini.google.com, proxy
-host-suffix, bard.google.com, proxy
-host-suffix, deepmind.com, proxy
-host-suffix, deepmind.google, proxy
-host-suffix, generativeai.google, proxy
+host, ai.google.dev, 全球加速
+host, makersuite.google.com, 全球加速
+host, alkalimakersuite-pa.clients6.google.com, 全球加速
+host-suffix, proactivebackend-pa.googleapis.com, 全球加速
+host, generativelanguage.googleapis.com, 全球加速
+host-suffix, gemini.google.com, 全球加速
+host-suffix, bard.google.com, 全球加速
+host-suffix, deepmind.com, 全球加速
+host-suffix, deepmind.google, 全球加速
+host-suffix, generativeai.google, 全球加速
+host, notebooklm.googleapis.com, 全球加速
+host, notebooklm-pa.googleapis.com, 全球加速
+host-suffix, notebooklm.google.com, 全球加速
+host-suffix, notebooklm.google, 全球加速
+host-suffix, aistudio.google.com, 全球加速
 
 # Claude
 # BEGIN AUTO UPSTREAM
 # END AUTO UPSTREAM
-host-suffix, anthropic.com, proxy
-host-suffix, claude.ai, proxy
+host-suffix, anthropic.com, 全球加速
+host-suffix, claude.ai, 全球加速
+host-suffix, claude.com, 全球加速
+host-suffix, claudeusercontent.com, 全球加速
 
 # Grok
 # BEGIN AUTO UPSTREAM
-host-suffix, grokbot.com, proxy
-host-suffix, grokipedia.com, proxy
-host-suffix, grok.x.com, proxy
+host-suffix, grokbot.com, 全球加速
+host-suffix, grokipedia.com, 全球加速
+host-suffix, grok.x.com, 全球加速
 # END AUTO UPSTREAM
-host, grok.com, proxy
-host-suffix, grok.com, proxy
-host-suffix, x.ai, proxy
+host-suffix, grok.com, 全球加速
+host-suffix, x.ai, 全球加速
+
+# Perplexity
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
+host-suffix, perplexity.ai, 全球加速
+host-suffix, perplexity.com, 全球加速
+host-suffix, pplx.ai, 全球加速
+host, ppl-ai-file-upload.s3.amazonaws.com, 全球加速
+
+# GitHub Copilot
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
+host-suffix, githubcopilot.com, 全球加速
+host, copilot-proxy.githubusercontent.com, 全球加速
+host, copilot-workspace.githubnext.com, 全球加速
+host, copilotprodattachments.blob.core.windows.net, 全球加速
+host, production-copilot-host-westus.webpubsub.azure.com, 全球加速
+
+# Cursor
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
+host-suffix, cursor.com, 全球加速
+host-suffix, cursor.sh, 全球加速
+host-suffix, cursorapi.com, 全球加速
+host-suffix, cursor-cdn.com, 全球加速
+host-suffix, cursorvm.com, 全球加速
+
+# OpenRouter
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
+host-suffix, openrouter.ai, 全球加速
+
+# Hugging Face
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
+host-suffix, huggingface.co, 全球加速
+host-suffix, hf.co, 全球加速
+host-suffix, hf.space, 全球加速

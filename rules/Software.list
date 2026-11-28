@@ -1,249 +1,294 @@
-# 国外常用软件分流规则，同类服务共用一个策略。
+# 国外常用软件分流规则，使用现有全球加速策略；各服务独立策略组目前未配置。
 # 参考 https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/QuantumultX
 
 # YouTubeMusic
 # BEGIN AUTO UPSTREAM
 # END AUTO UPSTREAM
-host, music.youtube.com, proxy
-user-agent, *YouTubeMusic*, proxy
-user-agent, *com.google.ios.youtubemusic*, proxy
-user-agent, YouTubeMusic*, proxy
-user-agent, com.google.ios.youtubemusic*, proxy
+host, music.youtube.com, 全球加速
 
 # YouTube
 # BEGIN AUTO UPSTREAM
 # END AUTO UPSTREAM
-host, youtubei.googleapis.com, proxy
-host, yt3.ggpht.com, proxy
-host-suffix, googlevideo.com, proxy
-host-suffix, video.google.com, proxy
-host-suffix, wide-youtube.l.google.com, proxy
-host-suffix, withyoutube.com, proxy
-host-suffix, youtu.be, proxy
-host-suffix, youtube-nocookie.com, proxy
-host-suffix, youtube-ui.l.google.com, proxy
-host-suffix, youtube.com, proxy
-host-suffix, youtubeeducation.com, proxy
-host-suffix, youtubei.googleapis.com, proxy
-host-suffix, youtubekids.com, proxy
-host-suffix, yt.be, proxy
-host-suffix, ytimg.com, proxy
-host-wildcard, youtube.*, proxy
-host-wildcard, youtube.*.*, proxy
-host-wildcard, youtube.com.*, proxy
-user-agent, *youtube*, proxy
-user-agent, com.google.ios.youtube*, proxy
+host, youtubei.googleapis.com, 全球加速
+host, yt3.ggpht.com, 全球加速
+host-suffix, googlevideo.com, 全球加速
+host-suffix, video.google.com, 全球加速
+host-suffix, wide-youtube.l.google.com, 全球加速
+host-suffix, withyoutube.com, 全球加速
+host-suffix, youtu.be, 全球加速
+host-suffix, youtube-nocookie.com, 全球加速
+host-suffix, youtube-ui.l.google.com, 全球加速
+host-suffix, youtube.com, 全球加速
+host-suffix, youtubeeducation.com, 全球加速
+host-suffix, youtubei.googleapis.com, 全球加速
+host-suffix, youtubekids.com, 全球加速
+host-suffix, yt.be, 全球加速
+host-suffix, ytimg.com, 全球加速
+host-wildcard, youtube.*, 全球加速
+host-wildcard, youtube.*.*, 全球加速
+host-wildcard, youtube.com.*, 全球加速
 
 # X
 # BEGIN AUTO UPSTREAM
 # END AUTO UPSTREAM
-host-suffix, ads-twitter.com, proxy
-host-suffix, cms-twdigitalassets.com, proxy
-host-suffix, periscope.tv, proxy
-host-suffix, pscp.tv, proxy
-host-suffix, t.co, proxy
-host-suffix, tellapart.com, proxy
-host-suffix, tweetdeck.com, proxy
-host-suffix, twimg.co, proxy
-host-suffix, twimg.com, proxy
-host-suffix, twimg.org, proxy
-host-suffix, twitpic.com, proxy
-host-suffix, twitter.biz, proxy
-host-suffix, twitter.com, proxy
-host-suffix, twitter.jp, proxy
-host-suffix, twittercommunity.com, proxy
-host-suffix, twitterflightschool.com, proxy
-host-suffix, twitterinc.com, proxy
-host-suffix, twitteroauth.com, proxy
-host-suffix, twitterstat.us, proxy
-host-suffix, twtrdns.net, proxy
-host-suffix, twttr.com, proxy
-host-suffix, twttr.net, proxy
-host-suffix, twvid.com, proxy
-host-suffix, vine.co, proxy
-host-suffix, x.com, proxy
-host-keyword, twitter, proxy
-ip-cidr, 192.133.76.0/22, proxy
-ip-cidr, 199.59.148.0/22, proxy
-ip-cidr, 199.96.56.0/21, proxy
-ip-cidr, 202.160.128.0/22, proxy
-ip-cidr, 209.237.192.0/19, proxy
-ip-cidr, 69.195.160.0/19, proxy
+host-suffix, ads-twitter.com, 全球加速
+host-suffix, cms-twdigitalassets.com, 全球加速
+host-suffix, periscope.tv, 全球加速
+host-suffix, pscp.tv, 全球加速
+host-suffix, t.co, 全球加速
+host-suffix, tellapart.com, 全球加速
+host-suffix, tweetdeck.com, 全球加速
+host-suffix, twimg.co, 全球加速
+host-suffix, twimg.com, 全球加速
+host-suffix, twimg.org, 全球加速
+host-suffix, twitpic.com, 全球加速
+host-suffix, twitter.biz, 全球加速
+host-suffix, twitter.com, 全球加速
+host-suffix, twitter.jp, 全球加速
+host-suffix, twittercommunity.com, 全球加速
+host-suffix, twitterflightschool.com, 全球加速
+host-suffix, twitterinc.com, 全球加速
+host-suffix, twitteroauth.com, 全球加速
+host-suffix, twitterstat.us, 全球加速
+host-suffix, twtrdns.net, 全球加速
+host-suffix, twttr.com, 全球加速
+host-suffix, twttr.net, 全球加速
+host-suffix, twvid.com, 全球加速
+host-suffix, vine.co, 全球加速
+host-suffix, x.com, 全球加速
+ip-cidr, 192.133.76.0/22, 全球加速
+ip-cidr, 199.59.148.0/22, 全球加速
+ip-cidr, 199.96.56.0/21, 全球加速
+ip-cidr, 202.160.128.0/22, 全球加速
+ip-cidr, 209.237.192.0/19, 全球加速
+ip-cidr, 69.195.160.0/19, 全球加速
 
 # Telegram
 # BEGIN AUTO UPSTREAM
 # END AUTO UPSTREAM
-host, api.imem.app, proxy
-host, api.swiftgram.app, proxy
-host-suffix, cdn-telegram.org, proxy
-host-suffix, comments.app, proxy
-host-suffix, contest.com, proxy
-host-suffix, graph.org, proxy
-host-suffix, legra.ph, proxy
-host-suffix, mbrx.app, proxy
-host-suffix, quiz.directory, proxy
-host-suffix, stel.com, proxy
-host-suffix, t.me, proxy
-host-suffix, tdesktop.com, proxy
-host-suffix, telega.one, proxy
-host-suffix, telegra.ph, proxy
-host-suffix, telegram-cdn.org, proxy
-host-suffix, telegram.dog, proxy
-host-suffix, telegram.me, proxy
-host-suffix, telegram.org, proxy
-host-suffix, telegram.space, proxy
-host-suffix, telegramdownload.com, proxy
-host-suffix, telesco.pe, proxy
-host-suffix, tg.dev, proxy
-host-suffix, tx.me, proxy
-host-suffix, usercontent.dev, proxy
-host-keyword, nicegram, proxy
-ip-cidr, 109.239.140.0/24, proxy
-ip-cidr, 139.59.210.98/32, proxy
-ip-cidr, 149.154.160.0/20, proxy
-ip-cidr, 196.55.216.167/32, proxy
-ip-cidr, 5.28.192.0/18, proxy
-ip-cidr, 91.108.0.0/16, proxy
-ip6-cidr, 2001:67c:4e8::/48, proxy
-ip6-cidr, 2001:b28:f23c::/47, proxy
-ip6-cidr, 2001:b28:f23f::/48, proxy
-ip6-cidr, 2a0a:f280::/29, proxy
-ip-asn, 211157, proxy
-ip-asn, 44907, proxy
-ip-asn, 59930, proxy
-ip-asn, 62014, proxy
-ip-asn, 62041, proxy
+host, api.imem.app, 全球加速
+host, api.swiftgram.app, 全球加速
+host-suffix, cdn-telegram.org, 全球加速
+host-suffix, comments.app, 全球加速
+host-suffix, contest.com, 全球加速
+host-suffix, graph.org, 全球加速
+host-suffix, legra.ph, 全球加速
+host-suffix, mbrx.app, 全球加速
+host-suffix, quiz.directory, 全球加速
+host-suffix, stel.com, 全球加速
+host-suffix, t.me, 全球加速
+host-suffix, tdesktop.com, 全球加速
+host-suffix, telega.one, 全球加速
+host-suffix, telegra.ph, 全球加速
+host-suffix, telegram-cdn.org, 全球加速
+host-suffix, telegram.dog, 全球加速
+host-suffix, telegram.me, 全球加速
+host-suffix, telegram.org, 全球加速
+host-suffix, telegram.space, 全球加速
+host-suffix, telegramdownload.com, 全球加速
+host-suffix, telesco.pe, 全球加速
+host-suffix, tg.dev, 全球加速
+host-suffix, tx.me, 全球加速
+host-suffix, usercontent.dev, 全球加速
+ip-cidr, 109.239.140.0/24, 全球加速
+ip-cidr, 139.59.210.98/32, 全球加速
+ip-cidr, 149.154.160.0/20, 全球加速
+ip-cidr, 196.55.216.167/32, 全球加速
+ip-cidr, 5.28.192.0/18, 全球加速
+ip-cidr, 91.108.0.0/16, 全球加速
+ip6-cidr, 2001:67c:4e8::/48, 全球加速
+ip6-cidr, 2001:b28:f23c::/47, 全球加速
+ip6-cidr, 2001:b28:f23f::/48, 全球加速
+ip6-cidr, 2a0a:f280::/29, 全球加速
+ip-asn, 211157, 全球加速
+ip-asn, 44907, 全球加速
+ip-asn, 59930, 全球加速
+ip-asn, 62014, 全球加速
+ip-asn, 62041, 全球加速
 
 # Spotify
 # BEGIN AUTO UPSTREAM
 # END AUTO UPSTREAM
-host, audio4-ak-spotify-com.akamaized.net, proxy
-host, cdn-spotify-experiments.conductrics.com, proxy
-host, heads-ak-spotify-com.akamaized.net, proxy
-host, spotify.com.edgesuite.net, proxy
-host, spotify.map.fastly.net, proxy
-host, spotify.map.fastlylb.net, proxy
-host-suffix, audio-ak-spotify-com.akamaized.net, proxy
-host-suffix, byspotify.com, proxy
-host-suffix, heads4-ak-spotify-com.akamaized.net, proxy
-host-suffix, pscdn.co, proxy
-host-suffix, scdn.co, proxy
-host-suffix, spoti.fi, proxy
-host-suffix, spotify-com.akamaized.net, proxy
-host-suffix, spotify-everywhere.com, proxy
-host-suffix, spotify.app.link, proxy
-host-suffix, spotify.com, proxy
-host-suffix, spotify.design, proxy
-host-suffix, spotifycdn.com, proxy
-host-suffix, spotifycdn.net, proxy
-host-suffix, spotifycharts.com, proxy
-host-suffix, spotifycodes.com, proxy
-host-suffix, spotifyforbrands.com, proxy
-host-suffix, spotifyjobs.com, proxy
-host-suffix, spotifynewsroom.jp, proxy
-host-suffix, spotilocal.com, proxy
-host-suffix, tospotify.com, proxy
-host-keyword, spotify, proxy
-user-agent, Spotify*, proxy
-ip-cidr, 104.154.127.126/32, proxy
-ip-cidr, 35.186.224.47/32, proxy
+host, audio4-ak-spotify-com.akamaized.net, 全球加速
+host, cdn-spotify-experiments.conductrics.com, 全球加速
+host, heads-ak-spotify-com.akamaized.net, 全球加速
+host, spotify.com.edgesuite.net, 全球加速
+host, spotify.map.fastly.net, 全球加速
+host, spotify.map.fastlylb.net, 全球加速
+host-suffix, audio-ak-spotify-com.akamaized.net, 全球加速
+host-suffix, byspotify.com, 全球加速
+host-suffix, heads4-ak-spotify-com.akamaized.net, 全球加速
+host-suffix, pscdn.co, 全球加速
+host-suffix, scdn.co, 全球加速
+host-suffix, spoti.fi, 全球加速
+host-suffix, spotify-com.akamaized.net, 全球加速
+host-suffix, spotify-everywhere.com, 全球加速
+host-suffix, spotify.app.link, 全球加速
+host-suffix, spotify.com, 全球加速
+host-suffix, spotify.design, 全球加速
+host-suffix, spotifycdn.com, 全球加速
+host-suffix, spotifycdn.net, 全球加速
+host-suffix, spotifycharts.com, 全球加速
+host-suffix, spotifycodes.com, 全球加速
+host-suffix, spotifyforbrands.com, 全球加速
+host-suffix, spotifyjobs.com, 全球加速
+host-suffix, spotifynewsroom.jp, 全球加速
+host-suffix, spotilocal.com, 全球加速
+host-suffix, tospotify.com, 全球加速
+user-agent, Spotify*, 全球加速
+ip-cidr, 104.154.127.126/32, 全球加速
+ip-cidr, 35.186.224.47/32, 全球加速
 
 # Meta
 # BEGIN AUTO UPSTREAM
 # END AUTO UPSTREAM
-host-suffix, cdninstagram.com, proxy
-host-suffix, instagr.am, proxy
-host-suffix, instagram.com, proxy
-host-suffix, facebook.com, proxy
-host-suffix, facebook.net, proxy
-host-suffix, fb.com, proxy
-host-suffix, fb.me, proxy
-host-suffix, fbcdn.com, proxy
-host-suffix, fbcdn.net, proxy
-host-suffix, fbsbx.com, proxy
-host-suffix, m.me, proxy
-host-suffix, messenger.com, proxy
-host-suffix, meta.com, proxy
-host-suffix, wa.me, proxy
-host-suffix, whatsapp.com, proxy
-host-suffix, whatsapp.net, proxy
-ip-cidr, 129.134.0.0/17, proxy
-ip-cidr, 157.240.0.0/17, proxy
-ip-cidr, 173.252.64.0/18, proxy
-ip-cidr, 31.13.64.0/18, proxy
-ip-asn, 32934, proxy
-host-suffix, threads.com, proxy
+host-suffix, cdninstagram.com, 全球加速
+host-suffix, instagr.am, 全球加速
+host-suffix, instagram.com, 全球加速
+host-suffix, facebook.com, 全球加速
+host-suffix, facebook.net, 全球加速
+host-suffix, fb.com, 全球加速
+host-suffix, fb.me, 全球加速
+host-suffix, fbcdn.com, 全球加速
+host-suffix, fbcdn.net, 全球加速
+host-suffix, fbsbx.com, 全球加速
+host-suffix, m.me, 全球加速
+host-suffix, messenger.com, 全球加速
+host-suffix, meta.com, 全球加速
+host-suffix, wa.me, 全球加速
+host-suffix, whatsapp.com, 全球加速
+host-suffix, whatsapp.net, 全球加速
+ip-cidr, 129.134.0.0/17, 全球加速
+ip-cidr, 157.240.0.0/17, 全球加速
+ip-cidr, 173.252.64.0/18, 全球加速
+ip-cidr, 31.13.64.0/18, 全球加速
+ip-asn, 32934, 全球加速
+host-suffix, threads.com, 全球加速
 
 # GitHub
 # BEGIN AUTO UPSTREAM
 # END AUTO UPSTREAM
-host-suffix, atom.io, proxy
-host-suffix, dependabot.com, proxy
-host-suffix, ghcr.io, proxy
-host-suffix, git.io, proxy
-host-suffix, github-atom-io-herokuapp-com.freetls.fastly.net, proxy
-host-suffix, github-avatars.oss-cn-hongkong.aliyuncs.com, proxy
-host-suffix, github-cloud.s3.amazonaws.com, proxy
-host-suffix, github.blog, proxy
-host-suffix, github.com, proxy
-host-suffix, github.community, proxy
-host-suffix, github.dev, proxy
-host-suffix, github.io, proxy
-host-suffix, githubapp.com, proxy
-host-suffix, githubassets.com, proxy
-host-suffix, githubcopilot.com, proxy
-host-suffix, githubhackathon.com, proxy
-host-suffix, githubnext.com, proxy
-host-suffix, githubpreview.dev, proxy
-host-suffix, githubstatus.com, proxy
-host-suffix, githubuniverse.com, proxy
-host-suffix, githubusercontent.com, proxy
-host-suffix, myoctocat.com, proxy
-host-suffix, npm.community, proxy
-host-suffix, npmjs.com, proxy
-host-suffix, npmjs.org, proxy
-host-suffix, opensource.guide, proxy
-host-suffix, rawgit.com, proxy
-host-suffix, rawgithub.com, proxy
-host-suffix, repo.new, proxy
-host-suffix, thegithubshop.com, proxy
-host-keyword, github, proxy
+host-suffix, atom.io, 全球加速
+host-suffix, dependabot.com, 全球加速
+host-suffix, ghcr.io, 全球加速
+host-suffix, git.io, 全球加速
+host-suffix, github-atom-io-herokuapp-com.freetls.fastly.net, 全球加速
+host-suffix, github-avatars.oss-cn-hongkong.aliyuncs.com, 全球加速
+host-suffix, github-cloud.s3.amazonaws.com, 全球加速
+host-suffix, github.blog, 全球加速
+host-suffix, github.com, 全球加速
+host-suffix, github.community, 全球加速
+host-suffix, github.dev, 全球加速
+host-suffix, github.io, 全球加速
+host-suffix, githubapp.com, 全球加速
+host-suffix, githubassets.com, 全球加速
+host-suffix, githubhackathon.com, 全球加速
+host-suffix, githubnext.com, 全球加速
+host-suffix, githubpreview.dev, 全球加速
+host-suffix, githubstatus.com, 全球加速
+host-suffix, githubuniverse.com, 全球加速
+host-suffix, githubusercontent.com, 全球加速
+host-suffix, myoctocat.com, 全球加速
+host-suffix, npm.community, 全球加速
+host-suffix, npmjs.com, 全球加速
+host-suffix, npmjs.org, 全球加速
+host-suffix, opensource.guide, 全球加速
+host-suffix, rawgit.com, 全球加速
+host-suffix, rawgithub.com, 全球加速
+host-suffix, repo.new, 全球加速
+host-suffix, thegithubshop.com, 全球加速
 
 # Google
 # BEGIN AUTO UPSTREAM
 # END AUTO UPSTREAM
-host-suffix, android.com, proxy
-host-suffix, androidify.com, proxy
-host-suffix, appspot.com, proxy
-host-suffix, blogger.com, proxy
-host-suffix, blogspot.com, proxy
-host-suffix, chrome.com, proxy
-host-suffix, chromium.org, proxy
-host-suffix, g.co, proxy
-host-suffix, gmail.com, proxy
-host-suffix, goo.gl, proxy
-host-suffix, google.cn, proxy
-host-suffix, google.co.jp, proxy
-host-suffix, google.co.uk, proxy
-host-suffix, google.com, proxy
-host-suffix, google.com.hk, proxy
-host-suffix, google.com.sg, proxy
-host-suffix, google.com.tw, proxy
-host-suffix, googleapis-cn.com, proxy
-host-suffix, googleapis.cn, proxy
-host-suffix, googleapis.com, proxy
-host-suffix, googlecode.com, proxy
-host-suffix, googlemail.com, proxy
-host-suffix, googlemaps.com, proxy
-host-suffix, googlephotos.com, proxy
-host-suffix, googleplay.com, proxy
-host-suffix, googlesource.com, proxy
-host-suffix, gstatic-cn.com, proxy
-host-suffix, gstatic.cn, proxy
-host-suffix, gstatic.com, proxy
-host-suffix, recaptcha.net, proxy
-host-suffix, googledrive.com, proxy
-host-suffix, googleusercontent.com, proxy
-host-suffix, gvt1.com, proxy
-host-suffix, gvt2.com, proxy
-host-suffix, ggpht.com, proxy
+host-suffix, android.com, 全球加速
+host-suffix, androidify.com, 全球加速
+host-suffix, appspot.com, 全球加速
+host-suffix, blogger.com, 全球加速
+host-suffix, blogspot.com, 全球加速
+host-suffix, chrome.com, 全球加速
+host-suffix, chromium.org, 全球加速
+host-suffix, g.co, 全球加速
+host-suffix, gmail.com, 全球加速
+host-suffix, goo.gl, 全球加速
+host-suffix, google.cn, 全球加速
+host-suffix, google.co.jp, 全球加速
+host-suffix, google.co.uk, 全球加速
+host-suffix, google.com, 全球加速
+host-suffix, google.com.hk, 全球加速
+host-suffix, google.com.sg, 全球加速
+host-suffix, google.com.tw, 全球加速
+host-suffix, googleapis-cn.com, 全球加速
+host-suffix, googleapis.cn, 全球加速
+host-suffix, googleapis.com, 全球加速
+host-suffix, googlecode.com, 全球加速
+host-suffix, googlemail.com, 全球加速
+host-suffix, googlemaps.com, 全球加速
+host-suffix, googlephotos.com, 全球加速
+host-suffix, googleplay.com, 全球加速
+host-suffix, googlesource.com, 全球加速
+host-suffix, gstatic-cn.com, 全球加速
+host-suffix, gstatic.cn, 全球加速
+host-suffix, gstatic.com, 全球加速
+host-suffix, recaptcha.net, 全球加速
+host-suffix, googledrive.com, 全球加速
+host-suffix, googleusercontent.com, 全球加速
+host-suffix, gvt1.com, 全球加速
+host-suffix, gvt2.com, 全球加速
+host-suffix, ggpht.com, 全球加速
+
+# Discord
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
+host-suffix, discord.com, 全球加速
+host-suffix, discord.gg, 全球加速
+host-suffix, discord.media, 全球加速
+host-suffix, discordapp.com, 全球加速
+host-suffix, discordapp.net, 全球加速
+host-suffix, discordcdn.com, 全球加速
+host-suffix, discordstatus.com, 全球加速
+host-suffix, dis.gd, 全球加速
+host, discord-attachments-uploads-prd.storage.googleapis.com, 全球加速
+
+# Microsoft / OneDrive
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
+host-suffix, microsoft.com, 全球加速
+host-suffix, microsoftonline.com, 全球加速
+host-suffix, office.com, 全球加速
+host-suffix, office365.com, 全球加速
+host-suffix, live.com, 全球加速
+host-suffix, onedrive.com, 全球加速
+host-suffix, 1drv.com, 全球加速
+host-suffix, livefilestore.com, 全球加速
+host-suffix, sharepoint.com, 全球加速
+host-suffix, sharepointonline.com, 全球加速
+host-suffix, microsoftpersonalcontent.com, 全球加速
+host, oneclient.sfx.ms, 全球加速
+
+# Dropbox
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
+host-suffix, dropbox.com, 全球加速
+host-suffix, dropboxapi.com, 全球加速
+host-suffix, dropboxstatic.com, 全球加速
+host-suffix, dropboxusercontent.com, 全球加速
+host-suffix, dropbox-dns.com, 全球加速
+host-suffix, db.tt, 全球加速
+
+# Notion
+# BEGIN AUTO UPSTREAM
+# END AUTO UPSTREAM
+host-suffix, notion.so, 全球加速
+host-suffix, notion.com, 全球加速
+host-suffix, notion.site, 全球加速
+host-suffix, notion-static.com, 全球加速
+host-suffix, notionusercontent.com, 全球加速
+host-suffix, notion.new, 全球加速
+
+# 开发工具与包仓库
+host-suffix, pypi.org, 全球加速
+host-suffix, pythonhosted.org, 全球加速
+host-suffix, docker.com, 全球加速
+host-suffix, docker.io, 全球加速
+host-suffix, dockerusercontent.com, 全球加速
