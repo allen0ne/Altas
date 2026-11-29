@@ -126,10 +126,22 @@
     }
 
     console.log('Instagram AdBlock: timeline response received');
+    var headers = $request.headers && typeof $request.headers === 'object' ? $request.headers : {};
+    var userAgent = '';
+    Object.keys(headers).some(function (key) {
+      if (key.toLowerCase() !== 'user-agent' || typeof headers[key] !== 'string') return false;
+      userAgent = headers[key];
+      return true;
+    });
+    var agentHint = userAgent ? (userAgent.toLowerCase().indexOf('instagram') >= 0 ? 'present' : 'absent') : 'unknown';
+    console.log('Instagram AdBlock: Instagram user-agent hint ' + agentHint);
     var body = $response.body;
     var parsed = JSON.parse(body);
     if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed) || !Array.isArray(parsed.feed_items)) {
       console.log('Instagram AdBlock: unsupported response structure');
+      if (parsed && parsed.status === 'fail') {
+        console.log('Instagram AdBlock: response status fail');
+      }
       $done({});
       return;
     }
