@@ -16,6 +16,7 @@ event-interaction https://ddgksf2013.top/scripts/server-info-pure.js, tag=节点
 [rewrite_local]
 
 [rewrite_remote]
+https://raw.githubusercontent.com/allen0ne/Altas/master/rewrite/Instagram-AdBlock.conf, tag=Instagram, update-interval=172800, opt-parser=true, enabled=true
 https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/Snippet/GoogleCAPTCHA.snippet, tag=Google人机功能增强@NobyDa, update-interval=86400, opt-parser=false, enabled=true
 https://ddgksf2013.top/rewrite/AiHuiShouAds.conf, tag=爱回收去广告@ddgksf2013, update-interval=86400, opt-parser=false, enabled=true
 https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/GoofishAds.conf, tag=闲鱼净化, update-interval=86400, opt-parser=false, enabled=true
@@ -65,50 +66,34 @@ alias = /iosapps.itunes.apple.com/iosapps.itunes.apple.com.download.ks-cdn.com
 doh-server=https://dns.alidns.com/dns-query,https://doh.pub/dns-query,https://1.1.1.1/dns-query
 
 [policy]
-static=媒体节点, 媒体自动测速, proxy, direct, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Emby.png
-url-latency-benchmark=媒体自动测速, server-tag-regex=^(?:(?=.*新加坡)(?=.*(?<!\d)0\.1(?!\d))|.*WS新加坡).*$, check-interval=300, tolerance=50, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Emby.png
-static=全球加速, proxy, 媒体节点, direct, 美国节点, 台湾节点, 香港节点, 日本节点, 狮城节点, 菲律宾节点, 印度节点, 韩国节点, 德国节点, 英国节点, 土耳其节点, 尼日利亚节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
-static=香港节点, server-tag-regex=(?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|美)).)*$, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png
-static=台湾节点, server-tag-regex=(?=.*(台|TW|(?i)Taiwan|Tai Wan))^((?!(港|日|韩|新|美)).)*$, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
-static=日本节点, server-tag-regex=(?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美)).)*$, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
-static=狮城节点, server-tag-regex=(?=.*(新|狮|獅|SG|(?i)Singapore))^((?!(港|台|日|韩|美)).)*$, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
+static=emby, emby测速, proxy, direct, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Emby.png
+url-latency-benchmark=emby测速, server-tag-regex=^(?:(?=.*新加坡)(?=.*(?<!\d)0\.1(?!\d))|.*WS新加坡).*$, check-interval=300, tolerance=50, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Emby.png
+static=全球加速, proxy, emby, direct, 美国节点, 台湾节点, 香港节点, 日本节点, 狮城节点, 菲律宾节点, 印度节点, 韩国节点, 德国节点, 英国节点, 土耳其节点, 尼日利亚节点, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/Global.png
+url-latency-benchmark=香港节点, server-tag-regex=(?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|美)).)*$, check-interval=600, tolerance=0, alive-checking=false, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/HK.png
+url-latency-benchmark=台湾节点, server-tag-regex=(?=.*(台|TW|(?i)Taiwan|Tai Wan))^((?!(港|日|韩|新|美)).)*$, check-interval=600, tolerance=0, alive-checking=false, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/TW.png
+url-latency-benchmark=日本节点, server-tag-regex=(?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美)).)*$, check-interval=600, tolerance=0, alive-checking=false, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/JP.png
+url-latency-benchmark=狮城节点, server-tag-regex=(?=.*(新|狮|獅|SG|(?i)Singapore))^((?!(港|台|日|韩|美)).)*$, check-interval=600, tolerance=0, alive-checking=false, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/SG.png
 static=美国节点, server-tag-regex=(?=.*(美|US|(?i)States|American))^((?!(港|台|日|韩|新)).)*$, img-url=https://raw.githubusercontent.com/Orz-3/mini/master/Color/US.png
-static=菲律宾节点, server-tag-regex=(?i)(菲律宾|Philippines|AnyTLS\.PH), img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Philippines.png
-static=印度节点, server-tag-regex=(?i)(印度|India|AnyTLS\.IN), img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/India.png
-static=韩国节点, server-tag-regex=(?i)(韩国|韓國|Korea|AnyTLS\.KR), img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Korea.png
-static=德国节点, server-tag-regex=(?i)(德国|德國|Germany|AnyTLS\.DE), img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Germany.png
-static=英国节点, server-tag-regex=(?i)(英国|英國|United Kingdom|AnyTLS\.UK), img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_Kingdom.png
-static=土耳其节点, server-tag-regex=(?i)(土耳其|Turkey|Türkiye|AnyTLS\.TR), img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Turkey.png
-static=尼日利亚节点, server-tag-regex=(?i)(尼日利亚|尼日利亞|Nigeria|AnyTLS\.NG), img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Africa_Map.png
+url-latency-benchmark=菲律宾节点, server-tag-regex=(?i)(菲律宾|Philippines|AnyTLS\.PH), check-interval=600, tolerance=0, alive-checking=false, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Philippines.png
+url-latency-benchmark=印度节点, server-tag-regex=(?i)(印度|India|AnyTLS\.IN), check-interval=600, tolerance=0, alive-checking=false, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/India.png
+url-latency-benchmark=韩国节点, server-tag-regex=(?i)(韩国|韓國|Korea|AnyTLS\.KR), check-interval=600, tolerance=0, alive-checking=false, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Korea.png
+url-latency-benchmark=德国节点, server-tag-regex=(?i)(德国|德國|Germany|AnyTLS\.DE), check-interval=600, tolerance=0, alive-checking=false, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Germany.png
+url-latency-benchmark=英国节点, server-tag-regex=(?i)(英国|英國|United Kingdom|AnyTLS\.UK), check-interval=600, tolerance=0, alive-checking=false, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_Kingdom.png
+url-latency-benchmark=土耳其节点, server-tag-regex=(?i)(土耳其|Turkey|Türkiye|AnyTLS\.TR), check-interval=600, tolerance=0, alive-checking=false, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Turkey.png
+url-latency-benchmark=尼日利亚节点, server-tag-regex=(?i)(尼日利亚|尼日利亞|Nigeria|AnyTLS\.NG), check-interval=600, tolerance=0, alive-checking=false, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Africa_Map.png
 [filter_remote]
-https://raw.githubusercontent.com/allen0ne/Altas/master/rules/AI.list, tag=AI服务, update-interval=172800, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/allen0ne/Altas/master/rules/Software.list, tag=国外软件, update-interval=172800, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/allen0ne/Altas/master/rules/China.list, tag=国内软件, update-interval=172800, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/allen0ne/Altas/master/rules/AI.list, tag=AI服务, force-policy=美国节点, update-interval=172800, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/allen0ne/Altas/master/rules/Software.list, tag=国外软件, force-policy=美国节点, update-interval=172800, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/allen0ne/Altas/master/rules/China.list, tag=国内软件, force-policy=direct, update-interval=172800, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/ddgksf2013/Filter/master/Unbreak.list, tag=规则修正, force-policy=direct, update-interval=172800, opt-parser=true, enabled=true
 https://raw.githubusercontent.com/Cats-Team/AdRules/main/qx.conf, tag=广告终结者, force-policy=reject, update-interval=172800, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/ppmina/Quantumult_X-rules/release/ruleset/apple.txt, tag=苹果服务, force-policy=direct, update-interval=172800, opt-parser=false, enabled=true
 [filter_local]
-#host-keyword, surrit, 媒体节点
-#host-keyword, missav, 媒体节点
-host-suffix, sooplive.co.kr, direct
-host-suffix, sooplive.com, direct
-host-suffix, cloudflare.com, proxy
-host-suffix, cloudflare.net, proxy
-host-suffix, cloudflareinsights.com, proxy
-host-suffix, bitwarden.com, direct
-host-suffix, bitwarden.eu, direct
-host-suffix, amazon.com, direct
-host-suffix, amazon.cn, direct
-host-suffix, amazon.co.jp, direct
-host-suffix, amazon.co.uk, direct
-host-suffix, amazonaws.com, direct
-host-keyword, ouonet, 媒体节点
-ip-cidr, 10.0.0.0/8, direct
-ip-cidr, 127.0.0.0/8, direct
-ip-cidr, 172.16.0.0/12, direct
-ip-cidr, 192.168.0.0/16, direct
-ip-cidr, 224.0.0.0/24, direct
-ip-cidr, 182.254.116.0/24, direct
+host-keyword, ouonet, emby
+host-keyword, sooplive, direct
+host-keyword, cloudflare, proxy
+host-keyword, bitwarden, direct
+host-keyword, amazon, direct
 geoip, cn, direct
 final, proxy
 
