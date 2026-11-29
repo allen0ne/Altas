@@ -16,7 +16,7 @@ event-interaction https://ddgksf2013.top/scripts/server-info-pure.js, tag=节点
 [rewrite_local]
 
 [rewrite_remote]
-https://raw.githubusercontent.com/allen0ne/Altas/master/rewrite/Instagram-AdBlock.conf, tag=Instagram, update-interval=172800, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/allen0ne/Altas/master/rewrite/Instagram-AdBlock.conf, tag=Instagram, update-interval=172800, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/Snippet/GoogleCAPTCHA.snippet, tag=Google人机功能增强@NobyDa, update-interval=86400, opt-parser=false, enabled=true
 https://ddgksf2013.top/rewrite/AiHuiShouAds.conf, tag=爱回收去广告@ddgksf2013, update-interval=86400, opt-parser=false, enabled=true
 https://github.com/ddgksf2013/Rewrite/raw/master/AdBlock/GoofishAds.conf, tag=闲鱼净化, update-interval=86400, opt-parser=false, enabled=true
