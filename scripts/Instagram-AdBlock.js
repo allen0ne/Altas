@@ -118,6 +118,13 @@
 
   try {
     var requestUrl = typeof $request === 'object' && $request ? $request.url : '';
+    // Diagnostic requests return untouched. Never log paths, headers, or data.
+    if (typeof $response === 'undefined' && typeof requestUrl === 'string' &&
+        /^https:\/\/i\.instagram\.com\/api\/v1\/feed\/(?!timeline\/)/i.test(requestUrl)) {
+      console.log('Instagram AdBlock: other feed request observed');
+      $done({});
+      return;
+    }
     if (typeof requestUrl !== 'string' ||
         !/^https:\/\/i\.instagram\.com\/api\/v1\/feed\/timeline\/(?:\?|$)/i.test(requestUrl) ||
         typeof $response !== 'object' || !$response || typeof $response.body !== 'string') {
