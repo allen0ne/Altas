@@ -3,7 +3,7 @@
  * Observation is the default. Set FILTER_ENABLED to true in a local script to
  * filter, or append #mode=filter to the script URL if the client exposes that
  * URL in $environment.sourcePath. The fragment requires device validation.
- * Only counts are logged. Original response bodies and identifiers are never logged.
+ * Only status and candidate counts are logged. Response bodies and identifiers are never logged.
  */
 (function () {
   'use strict';
@@ -125,9 +125,11 @@
       return;
     }
 
+    console.log('Instagram AdBlock: timeline response received');
     var body = $response.body;
     var parsed = JSON.parse(body);
     if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed) || !Array.isArray(parsed.feed_items)) {
+      console.log('Instagram AdBlock: unsupported response structure');
       $done({});
       return;
     }
@@ -156,11 +158,13 @@
     var sourcePath = typeof $environment === 'object' && $environment ? $environment.sourcePath : '';
     var filterMode = FILTER_ENABLED ||
       (typeof sourcePath === 'string' && /(?:#|&)mode=filter(?:&|$)/.test(sourcePath));
+    console.log('Instagram AdBlock: mode ' + (filterMode ? 'filter' : 'observe'));
     if (!filterMode) {
       console.log('Instagram AdBlock: candidate count ' + candidates);
       $done({});
       return;
     }
+    console.log('Instagram AdBlock: candidate count ' + candidates);
     if (candidates === 0) {
       $done({});
       return;
@@ -169,6 +173,13 @@
     $done({ body: updated });
   } catch (error) {
     // An unrecognized or malformed response must remain untouched.
+    try {
+      if (typeof console !== 'undefined' && typeof console.log === 'function') {
+        console.log('Instagram AdBlock: response could not be processed');
+      }
+    } catch (loggingError) {
+      // Logging is optional and must not prevent the original response returning.
+    }
     $done({});
   }
 }());
