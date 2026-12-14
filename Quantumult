@@ -46,8 +46,8 @@ https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.re
 [server_local]
 
 [server_remote]
-https://s1.smjc2dy.com/smjc2/b20a0cef4a18ed43e15a9b11915d3153, tag=三毛, update-interval=172800, opt-parser=true, enabled=true
 https://oss1-china-alibaba-bucket.selectgroup.click/api/graphql?token=4ab099be5428b2889b74e7ff61a66d1d, tag=OuO, update-interval=172800, opt-parser=true, enabled=true
+https://s1.smjc2dy.com/smjc2/b20a0cef4a18ed43e15a9b11915d3153, tag=三毛, update-interval=172800, opt-parser=true, enabled=true
 https://dash.xn--cp3a08l.com/api/v1/pq/c74d488b19189e94dc803d9b1f444a8c, tag=赔钱, update-interval=172800, opt-parser=false, enabled=true
 https://c7a91e3b-84d2-4c6f-9b71-2e8d4a6f3c11.com/sabusuku?token=55c3f0cc341a3dbbc28d5df0bbaeff21, tag=cat, update-interval=172800, opt-parser=true, enabled=false
 https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml#delreg=.*&rename=@tg%40ddgksf2021-+@num-$index7, tag=墨鱼临时订阅, update-interval=3600, opt-parser=true, enabled=false
