@@ -18,14 +18,14 @@ host, production-openaicom-storage.azureedge.net, 全球加速
 
 # Gemini
 # BEGIN AUTO UPSTREAM
+host-suffix, gemini.google, 全球加速
+host-suffix, gemini.gstatic.com, 全球加速
 host, alkalicore-pa.clients6.google.com, 全球加速
-host, geminiweb-pa.clients.google.com, 全球加速
-host, geminiweb-pa.clients6.google.com, 全球加速
 host, appsgenaiserver-pa.clients.google.com, 全球加速
 host, appsgenaiserver-pa.clients6.google.com, 全球加速
 host, appsgenaiserver-pa.googleapis.com, 全球加速
-host-suffix, gemini.google, 全球加速
-host-suffix, gemini.gstatic.com, 全球加速
+host, geminiweb-pa.clients.google.com, 全球加速
+host, geminiweb-pa.clients6.google.com, 全球加速
 # END AUTO UPSTREAM
 host, ai.google.dev, 全球加速
 host, makersuite.google.com, 全球加速
@@ -53,9 +53,9 @@ host-suffix, claudeusercontent.com, 全球加速
 
 # Grok
 # BEGIN AUTO UPSTREAM
+host-suffix, grok.x.com, 全球加速
 host-suffix, grokbot.com, 全球加速
 host-suffix, grokipedia.com, 全球加速
-host-suffix, grok.x.com, 全球加速
 # END AUTO UPSTREAM
 host-suffix, grok.com, 全球加速
 host-suffix, x.ai, 全球加速
